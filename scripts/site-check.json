@@ -2,5 +2,7 @@
   "search": {
     "ch-01-getting-started": true,
     "sources": false
-  }
+  },
+  "maxWebBytes": 1000000,
+  "maxExportBytes": 1000000
 }

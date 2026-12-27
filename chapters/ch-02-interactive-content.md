@@ -62,3 +62,25 @@ What is the tenth triangular number, using the function above?
 
 `triangular_number(10)` is 55.
 ```
+
+## Use the figures to check your reasoning
+
+In {ref}`fig:starter:triangles`, each new row contributes one more dot than
+the row above it. Draw two copies of the four-row triangle. Turn one upside
+down and fit them together to make a rectangle.
+
+```{exercise}
+:label: ex:starter:rectangle
+
+What are the dimensions of the rectangle? How does the same construction
+explain the division by two in the code?
+```
+
+```{solution} ex:starter:rectangle
+:label: sol:starter:rectangle
+:class: dropdown
+
+The rectangle has four rows of five dots. Each triangle contains half of
+the 20 dots. For $n$ rows, each pair of complementary rows has $n+1$ dots,
+so one triangle contains $n(n+1)/2$ dots.
+```

@@ -29,9 +29,9 @@ make authoring, testing, and deployment predictable from the first commit.
    ```
 
 4. Replace the placeholder title, author, description, and `github` value in
-   `myst.yml`. Update `site.nav` so Sources points at your repo’s `SOURCES.md`.
+   `myst.yml`. The Sources link opens the local attribution page.
 5. Fill in [`SOURCES.md`](SOURCES.md) with attribution for the source work.
-6. Replace the sample pages and add every new page to `project.toc`.
+6. Replace the sample pages, update `project.toc` and change the sample search slugs in `scripts/site-check.json` to match your book.
 7. Swap `images/logo.svg`, `images/logo-dark.svg`, and `images/favicon.svg` for
    your branding.
 8. In **Settings → Pages**, choose **GitHub Actions** as the source.
@@ -96,6 +96,20 @@ HTML page. It respects `BASE_URL`, including GitHub Pages project paths.
 
 Browsers control whether and when an install prompt appears. PWA features require
 HTTPS in production (GitHub Pages provides it) or `localhost` during development.
+
+## Site checks and photographs
+
+Both `npm run check` and `npm run build` check the published files listed by
+MyST and report their total size. In [site-check.json](scripts/site-check.json),
+set each selected page slug to `true` for inclusion in search or `false` for
+exclusion. Set the actual visibility on its TOC entry in `myst.yml`. Excluded
+pages remain public. Chapter 2 demonstrates a prediction card and a composite
+figure with separate image descriptions.
+
+Run `node scripts/web-photos.mjs images/photo.jpg` to generate or refresh
+`images/photo.avif`. Review the result and reference it in Markdown. Keep
+the JPEG for archival and print use. See the [Bindery guide](https://github.com/QuadriviumPress/bindery/blob/main/doc/myst-site-checks.md)
+for budgets, stable asset URLs and examples.
 
 ## Contributing
 

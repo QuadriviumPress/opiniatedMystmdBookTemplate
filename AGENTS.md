@@ -22,3 +22,10 @@ None. This repository is the starter copy of the baseline. Copy it for a new MyS
 ## Presentation gap
 
 The sample chapters demonstrate the target markup. There is no deferred gap in this starter.
+
+## Site checks
+
+Both build commands run `scripts/check-site.mjs`. Edit the page slugs in
+`scripts/site-check.json` when replacing the examples. Run `npm run verify`
+for the metadata and site checker tests. The optional web photo converter
+takes explicit JPEG paths and writes sibling AVIF files.

@@ -10,6 +10,28 @@ plugins when your book needs them.
 
 ## A small example
 
+```{card} Predict the output
+:class: qp-prediction
+
+Arrange dots in rows of one, two, three, and four. How many dots would you
+need for ten rows? Make a prediction before reading the code.
+```
+
+`````{figure}
+:label: fig:starter:triangles
+
+````{grid} 1 2 2 2
+```{grid-item}
+![Six dots in three rows of one, two, and three dots](../images/triangle-3.svg)
+```
+```{grid-item}
+![Ten dots in four rows of one, two, three, and four dots](../images/triangle-4.svg)
+```
+````
+
+Adding a fourth row increases the total from six dots to ten.
+`````
+
 ```{code-block} python
 :caption: A short Python example
 

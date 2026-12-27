@@ -27,6 +27,8 @@ project:
       children:
         - file: chapters/ch-01-getting-started.md
         - file: chapters/ch-02-interactive-content.md
+    - file: SOURCES.md
+      searchable: false
 site:
   template: book-theme
   title: Your Book Title
@@ -41,4 +43,4 @@ site:
     hide_authors: false
   nav:
     - title: Sources & Attribution
-      url: https://github.com/QuadriviumPress/opiniatedMystmdBookTemplate/blob/main/SOURCES.md
+      url: /sources

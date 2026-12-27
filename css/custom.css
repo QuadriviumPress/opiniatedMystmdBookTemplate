@@ -175,3 +175,12 @@
 a {
   text-underline-offset: 0.15em;
 }
+
+/* The current book theme omits the directive class. Scope its fallback
+   to the prediction card directly following this sample heading. */
+.qp-prediction,
+#a-small-example + .myst-card {
+  border-inline-start: 0.3rem solid #0d9488;
+  background-color: color-mix(in srgb, #0d9488 8%, transparent);
+  break-inside: avoid;
+}

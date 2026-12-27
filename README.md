@@ -79,7 +79,7 @@ Use `npm ci` in CI and whenever you want an exact install from the lockfile.
 - Follow the [QuadriviumPress MyST baseline](https://github.com/QuadriviumPress/bindery/blob/main/doc/myst-baseline.md). This repository is the starter copy. Record any extra script in `AGENTS.md`.
 - Keep chapters under `chapters/` as `ch-NN-slug.md` and list reading order in `myst.yml`.
 - Mark problems with `{exercise}` and hide answers in a `{solution}` dropdown. Use `{note}`, `{important}`, `{tip}`, and `{warning}` for the roles in the [presentation skill](https://github.com/QuadriviumPress/bindery/blob/main/skills/quadrivium-myst-presentation/SKILL.md).
-- Keep attribution current in `SOURCES.md` and linked from `site.nav`.
+- Keep `SOURCES.md` in the TOC with `searchable: false`. Keep Book catalogue and Sources & Attribution first in `site.nav`. Omit `logo_url` so the logo follows the book prefix.
 - Commit `package-lock.json`; use local npm scripts instead of a global MyST install.
 - Treat warnings and build failures as changes to resolve before merging.
 - Give figures useful filenames and accessible alternative text.

@@ -1,3 +1,4 @@
+# Bindery defaults
 node_modules/
 _build/
 .myst/
@@ -5,3 +6,4 @@ _build/
 .env.*
 .DS_Store
 npm-debug.log*
+# End Bindery defaults

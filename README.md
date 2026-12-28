@@ -89,7 +89,7 @@ Use `npm ci` in CI and whenever you want an exact install from the lockfile.
 
 ## PWA behavior
 
-`npm run build` runs MyST and then `scripts/setup-pwa.mjs`. The script derives
+`npm run build` runs MyST and then `myst-tools pwa`. The command derives
 the app name and description from `myst.yml`, generates 192 px and 512 px icons,
 copies the service worker, and injects the manifest and registration into every
 HTML page. It respects `BASE_URL`, including GitHub Pages project paths.
@@ -106,7 +106,7 @@ exclusion. Set the actual visibility on its TOC entry in `myst.yml`. Excluded
 pages remain public. Chapter 2 demonstrates a prediction card and a composite
 figure with separate image descriptions.
 
-Run `node scripts/web-photos.mjs images/photo.jpg` to generate or refresh
+Run `npx myst-tools photos images/photo.jpg` to generate or refresh
 `images/photo.avif`. Review the result and reference it in Markdown. Keep
 the JPEG for archival and print use. See the [Bindery guide](https://github.com/QuadriviumPress/bindery/blob/main/doc/myst-site-checks.md)
 for budgets, stable asset URLs and examples.

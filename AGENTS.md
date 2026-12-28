@@ -25,7 +25,7 @@ The sample chapters demonstrate the target markup. There is no deferred gap in t
 
 ## Site checks
 
-Both build commands run `scripts/check-site.mjs`. Edit the page slugs in
+Both build commands run `myst-tools check-site`. Edit the page slugs in
 `scripts/site-check.json` when replacing the examples. Run `npm run verify`
 for the metadata and site checker tests. The optional web photo converter
 takes explicit JPEG paths and writes sibling AVIF files.

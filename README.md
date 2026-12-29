@@ -24,7 +24,7 @@ make authoring, testing, and deployment predictable from the first commit.
    ```bash
    git clone https://github.com/YOUR-ACCOUNT/YOUR-BOOK.git
    cd YOUR-BOOK
-   npm install
+   npm ci
    npm run start
    ```
 
@@ -39,10 +39,27 @@ make authoring, testing, and deployment predictable from the first commit.
 No `gh-pages` branch is needed: the deployment workflow publishes the generated
 `_build/html` artifact directly through GitHub Pages.
 
+## Shared infrastructure
+
+This starter is the minimal MyST profile. Register the new book in Bindery's
+catalog and declare its capabilities in `config/myst/profiles.json`. From a
+sibling Bindery checkout, run the following to inspect the generated files,
+managed blocks and commands for your book.
+
+```bash
+python3 scripts/myst_reference.py --book YOUR-BOOK
+scripts/quire myst diff --book YOUR-BOOK
+scripts/quire myst verify --book YOUR-BOOK
+```
+
+Keep chapter paths, branding, source credits and specialized checks in the
+book. Change shared workflow and PWA behavior in Bindery. The reference
+command prints JSON and leaves the checkout unchanged.
+
 ## Build
 
 ```bash
-npm install
+npm ci
 npm run start
 npm run verify
 npm run build

@@ -12,7 +12,7 @@
   "scripts": {
     "start": "myst start",
     "build": "myst build --html && myst-tools pwa && myst-tools check-site",
-    "verify": "myst-tools verify",
+    "verify": "myst-tools verify && myst-tools structure",
     "deploy": "npm run verify && myst build --html --strict && myst-tools pwa && myst-tools check-site",
     "check": "npm run verify && myst build --html --strict --check-links && myst-tools pwa && myst-tools check-site"
   },
@@ -20,6 +20,6 @@
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-tools": "2.6.0"
+    "@quadriviumpress/myst-tools": "2.8.0"
   }
 }

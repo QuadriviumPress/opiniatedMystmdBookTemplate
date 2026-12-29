@@ -8,6 +8,13 @@ MyST can render code cells and rich scientific content. This starter keeps the
 toolchain lightweight, while leaving room to add Jupyter kernels or custom
 plugins when your book needs them.
 
+```{note} Learning objectives
+After this chapter you should be able to
+
+1. find the number of dots in a triangle of any size, and
+2. use a figure to explain why the formula divides by two.
+```
+
 ## A small example
 
 ```{card} Predict the output
@@ -44,6 +51,23 @@ print(triangular_number(10))
 The deployed site is also a Progressive Web App. After a reader visits pages,
 the service worker retains them for offline reading. The offline screen covers
 pages that have not yet been cached.
+
+## A worked example
+
+Keep the steps of a worked example visible. Readers learn from the steps, so do
+not hide them in a dropdown.
+
+`````{admonition} Worked example: seven rows
+:class: tip
+
+**Question.** How many dots fill a triangle with seven rows?
+
+**Solution.** Two copies of the triangle fit together into a rectangle with
+seven rows of eight dots. The rectangle holds $7 \times 8 = 56$ dots, and each
+triangle holds half of them, or 28.
+
+**Check.** Adding the rows directly gives $1+2+3+4+5+6+7=28$.
+`````
 
 ## Check the pattern
 
@@ -83,4 +107,11 @@ explain the division by two in the code?
 The rectangle has four rows of five dots. Each triangle contains half of
 the 20 dots. For $n$ rows, each pair of complementary rows has $n+1$ dots,
 so one triangle contains $n(n+1)/2$ dots.
+```
+
+## Summary
+
+```{important} Key takeaways
+- A triangle with $n$ rows holds $n(n+1)/2$ dots.
+- Two equal triangles form a rectangle, which explains the division by two.
 ```

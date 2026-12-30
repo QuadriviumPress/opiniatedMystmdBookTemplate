@@ -87,7 +87,6 @@ Use `npm ci` in CI and whenever you want an exact install from the lockfile.
 | `css/` | Book-specific styles |
 | `scripts/` | Validation and post-build PWA tooling |
 | `AGENTS.md` | Commands and any intentional differences from the QuadriviumPress MyST baseline |
-| `pwa/` | Offline fallback and service worker source |
 | `.github/workflows/ci.yml` | Pull-request validation and build |
 | `.github/workflows/deploy.yml` | Build and GitHub Pages deployment |
 
@@ -106,7 +105,7 @@ Use `npm ci` in CI and whenever you want an exact install from the lockfile.
 
 ## PWA behavior
 
-`npm run build` runs MyST and then `myst-tools pwa`. The command derives
+`npm run build` runs `myst-tools site`, which builds HTML and installs offline and keyboard support. The command derives
 the app name and description from `myst.yml`, generates 192 px and 512 px icons,
 copies the service worker, and injects the manifest and registration into every
 HTML page. It respects `BASE_URL`, including GitHub Pages project paths.

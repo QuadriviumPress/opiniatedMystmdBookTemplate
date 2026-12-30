@@ -10,6 +10,8 @@ project:
   license: CC-BY-SA-4.0
   open_access: true
   github: QuadriviumPress/opiniatedMystmdBookTemplate
+  thumbnail: images/social-card.png
+  subject: Open textbook
   keywords:
     - open textbook
     - interactive book
@@ -33,3 +35,10 @@ site:
     logo_text: Your Book
     style: css/custom.css
     hide_authors: false
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/opiniatedMystmdBookTemplate/issues/new?labels=correction
